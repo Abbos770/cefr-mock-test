@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://YOUR-USERNAME.github.io/cefr-mock-test/sitemap.xml
+Sitemap: https://abbos770.github.io/cefr-mock-test/sitemap.xml
