@@ -67,7 +67,7 @@ function updateStaticTexts() { $$("[data-tk]").forEach(el => el.textContent = t(
 
 /* ---------- views ---------- */
 function home() {
-  document.title = "CEFR Mock Test — " + t("hero_title");
+document.title = "English Level Practice — " + t("hero_title");
   const cards = LEVELS.map(l => {
     const p = levelPct(l.id);
     return `<a class="lv" style="--c:${l.color}" href="#level-${l.id}">
@@ -92,7 +92,7 @@ function home() {
 
 function levelPage(id) {
   const l = levelById(id), B = BANK[id];
-  document.title = `${id.toUpperCase()} ${l.name.en} — CEFR Mock Test`;
+document.title = `${id.toUpperCase()} ${l.name.en} — English Level Practice`;
   const meta = s => {
     const d = B[s];
     if (s === "reading") return `${d.time} ${t("min")} · ${d.q.length} ${t("questions")}`;
@@ -491,7 +491,7 @@ function speaking(id) {
 
 /* ---------- history ---------- */
 function history() {
-  document.title = t("history_title") + " — CEFR Mock Test";
+ document.title = t("history_title") + " — English Level Practice";
   const h = getHist();
   const avg = h.length ? Math.round(h.reduce((a, r) => a + r.score, 0) / h.length) : 0;
   app.innerHTML = `<section class="band"><div class="wrap col">
